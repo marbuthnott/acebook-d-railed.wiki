@@ -24,11 +24,15 @@ We had our 10am morning standup where we looked again at the specifications and 
 
 Starting out on the setup our error was to have two separate groups doing something that is inherently very similar; the work in travis was directly incorporated in heroku and visa versa. With both teams being new to this we struggled on for most of the morning, trying all the while to work on the CICD across two computers and encountering plenty of problems with our sync. Fortunately, our lunchtime standup would highlight this issue and make us re organise our setup, for the afternoon we would have three continue their research on rails while the setup continued on a single computer. TESTS GREEN AND AUTO DEPLOYMENT ON HEROKU!! SUCCESS!!
 
-Now to starting our carefully coordinated plan to start on the code and nail the sign up page by the end of the day. Again, as Rails was new territory, we adopted mobbing as our development process where all of us crowded around a single computer to complete the first feature. This worked well as it allowed us to learn the code and bring everyone onto the same page, however, be wary of having too many on one computer... six is about the limit.
+Now to start our carefully coordinated plan to start on the code and nail the sign up page by the end of the day. Again, as Rails was new territory, we adopted mobbing as our development process where all of us crowded around a single computer to complete the first feature. This worked well as it allowed us to learn the code and bring everyone onto the same page, however, be wary of having too many on one computer... six is about the limit.
 
 By the end of day 2 we were 90% of the way there with the sign up feature, and after night of rest and rails research were confident of an 'ell ova good Wednesday. Full steam ahead!!
 
 ### Wednesday 19th June 2019
+
+Coming in on Wednesday feeling a little more confident on rails made a big difference. We made use of two awesome resources to start out with; the [rails starter guide](https://guides.rubyonrails.org/getting_started.html), and [ruby on rails in 60 minutes Youtube video](https://www.youtube.com/watch?v=pPy0GQJLZUM&t=2643s). Both tutorials demo setting up a CRUD (Create Delete Update Destroy) application which is exactly what the Acebook user stories were asking us to do... 'This'll be a walk in the pack' we all chimed in unison.
+
+
 
 ### Summary of the day
 Mobbing on beginning the sign up page
