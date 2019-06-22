@@ -14,7 +14,7 @@ With most of the day spent in the project brief and immersing ourselves in the p
 
 We decided to split ourselves into two teams of three, we wouldn't necessarily do this again, however, as we were all new to rails we thought it would speed up our approach having more heads focussing on a single problem. Ollie, Vlad and Cosmin would look at hosting our project on Heroku while Magnus, Edina and Lucy would work on achieving Continuous Integration and Deployment ([CICD](https://medium.com/@nirespire/what-is-cicd-concepts-in-continuous-integration-and-deployment-4fe3f6625007)) through Travis. GET TO WORK!!
 
-Needless to say when yoga time came about all we had done was research the setup procedure and have a (marginally) better understanding of Rails. We hoped setting ourselves up for a strong Tuesday!
+Needless to say when yoga time came about all we had done was research the setup procedure and have a (marginally) better understanding of Rails. We hoped this would ourselves up for a strong Tuesday!
 
 ### Tuesday 18th June 2019
 
@@ -22,16 +22,29 @@ Starting out again on Tuesday we were all feeling slightly more confident on rai
 
 We had our 10am morning standup where we looked again at the specifications and came up with a feature model (see below); this took a fair amount of time but hope it stuck to the old analogy 'time spent in recce is seldom wasted' and would pay dividends when it came to writing the code. To complete our standup we came up with a plan for the day which was to (hopefully) setup the environment by mid morning and start coding in the afternoon.
 
-Starting out on the setup our error was to have two separate groups doing something that is inherently very similar; the work in travis was directly incorporated in heroku and visa versa. With both teams being new to this we struggled on for most of the morning, trying all the while to work on the CICD across two computers and encountering plenty of problems with our sync. Fortunately, our lunchtime standup would highlight this issue and make us re organise our setup, for the afternoon we would have three continue their research on rails while the setup continued on a single computer. TESTS GREEN AND AUTO DEPLOYMENT ON HEROKU!! SUCCESS!!
+Starting out on the setup our error was to have two separate groups doing something that is inherently very similar; the work in travis was directly incorporated in heroku and visa versa. With both teams being new to this we struggled on for most of the morning, trying all the while to work on the CICD across two computers and encountering plenty of problems with our sync. Fortunately, our lunchtime standup would highlight this issue and make us re organise our setup, for the afternoon three of the team would continue their research on rails while the setup continued on a single computer. TESTS GREEN AND AUTO DEPLOYMENT ON HEROKU!! SUCCESS!! 
 
-Now to start our carefully coordinated plan to start on the code and nail the sign up page by the end of the day. Again, as Rails was new territory, we adopted mobbing as our development process where all of us crowded around a single computer to complete the first feature. This worked well as it allowed us to learn the code and bring everyone onto the same page, however, be wary of having too many on one computer... six is about the limit.
+Now to start our carefully coordinated plan to start on the code and nail the sign up page by the end of the day. Again, as Rails was new territory, we adopted mobbing as our development process where all of us crowded around a single computer to complete the first feature. This worked well as it allowed us to learn the code and made everyone learn at the same pace, however, be wary of having too many on one computer... six is about the limit.
 
-By the end of day 2 we were 90% of the way there with the sign up feature, and after night of rest and rails research were confident of an 'ell ova good Wednesday. Full steam ahead!!
+By the end of day 2 we were 90% of the way there with the sign up feature, and after a night of rest and rails research we were confident of an 'ell ova good Wednesday. Full steam ahead!!
 
 ### Wednesday 19th June 2019
 
-Coming in on Wednesday feeling a little more confident on rails made a big difference. We made use of two awesome resources to start out with; the [rails starter guide](https://guides.rubyonrails.org/getting_started.html), and [ruby on rails in 60 minutes Youtube video](https://www.youtube.com/watch?v=pPy0GQJLZUM&t=2643s). Both tutorials demo setting up a CRUD (Create Delete Update Destroy) application which is exactly what the Acebook user stories were asking us to do... 'This'll be a walk in the pack' we all chimed in unison.
+Coming in on Wednesday feeling a little more confident on rails made a big difference. We made use of two awesome resources to start out with; the [rails starter guide](https://guides.rubyonrails.org/getting_started.html), and [ruby on rails in 60 minutes Youtube video](https://www.youtube.com/watch?v=pPy0GQJLZUM&t=2643s). Both tutorials demo setting up a CRUD (Create Read Update Destroy) application which is exactly what the Acebook user stories were asking us to do... 'This'll be a walk in the pack' we chimed in unison.
 
+Our morning standup was focused on what we needed to do for the day. Alice (our coach for the week) sat in on it and had suggested having a 'where are you at with the project?' from each person in the group ahead of jumping into the planning. As our second standup there was definitely room to improve its structure, but even as novices to Agile each individual came away with a picture of what they should be looking to achieve over the course of the day, an alright start for a bunch of group development newbies.
+
+The plan was to split into two teams of three and work through the two features that were clearly separate, the sign-in/signup feature and the create, update and destroy posts feature. We felt that there shouldn't be too much conflict in the code, while the development teams of three would allow us greater flexibility as we continued to find our feet with ruby on rails.
+
+Starting out our progress was good. By mid morning the posts team had made some in roads into their user stories while the signup team had completed their feature... seemed like a great time for a merge. This is the point at which we came across our first blocker. The merge was a complicated one for anyone who is new to rails, and being unfamiliar with the code it is all too easy to become lost in it; this is what we think happened on this occasion. The next 2-3 hours were spent untangling. This was our first major stall and good lesson learnt! Small, frequent and uncomplicated merges are crucial when coding big features - may not be by the book but definitely something that would have helped us on this occasion.
+
+By the afternoon we were clear and able to make headway into the the sign-in and posts features. While the pace of work wasn't what we had planned for, we were certainly ending the day with an even clearer picture of the power of ruby on rails.
+
+### Thursday 20th June 2019
+
+Already Thursday! We AT LAST had a grasp on the basics of rails, so today was the day where progress into the features would be made.
+
+Our morning standup was far more effective. We had an initial round robin with a 30 second 'where you at with the project' and 'what you'd achieved', a seriously good process to set the scene. Secondly we planned off our feature model which made delegation of features way easier. Today we would start pairing for real, 
 
 
 ### Summary of the day
