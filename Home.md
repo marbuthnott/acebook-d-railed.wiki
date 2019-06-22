@@ -58,6 +58,10 @@ Ahead of bringing the updated post features into the master we had our end of we
 
 Another big take away from our session with Alice was that all of us didn't necessarily have a thorough understanding of the request/response cycle or MVC model of a ruby on rails web app. To try and remedy this we took another 30 mins to try and draw it out ourselves, the big '?' that came out of those 30mins was how the hell does 'config/routes.rb' look after our controllers!? Deciding this was a little above our pay grade (and to stop any more confusion) we decided to ask Alice to give us a hand. After a session on the white board we had an invaluable overview of how data works its way around a ruby on rail application! Ollie also came across another seriously useful [Request Response Cycle article](https://www.codecademy.com/articles/request-response-cycle-forms) from Codecademy.
 
+Another aspect we had picked up on, and which Alice was able to help us out, was that we had only be implementing feature tests to test drive our application, and had, up until now, not been working with unit tests as we simply didn't know how to implement when using rails (the entire model is managed by active record and rails... where do we start!) Alice handed us a helpful resource, [what should we test in a rails app](https://github.com/makersacademy/course/blob/master/engineering_projects/toolbox.md#what-should-we-test-in-a-rails-app) (being late in the day the testing itself would have to wait until next week).
+
+Coming back into we got the posts features merged and launched into as much 'cleaning' of code as possible before letting loose over the weekend.
+
 
 ### Summary of the day
 Mobbing on beginning the sign up page
