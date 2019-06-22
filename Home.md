@@ -50,6 +50,14 @@ The plan was to start pairing for real as opposed to working in groups of three 
 
 The pairing gave us a flying start. Everyone was fully invested in their own features but also had a good understanding of what was happening elsewhere in the project. Each group came across their own blockers but we now knew we had a fully functioning master that we could always fall back on. By the end of the day we had a posts feature where you could update and delete a post (it still wasn't user specific but nearly there), a sign in and sign up feature, as well as our very 'likes' feature. Some smooth progress. Tomorrow would be the day for the various branch merges, and given the drama the previous one landed us in there was a bit of nervous anticipation.
 
+### Friday 21st June 2019
+
+With some wizard like work from Edina, Vlad, Lucy and Ollie our merge worked like something close to clockwork, or at least the next best thing. With the sign/signup and likes features now in the master we were cooking on gas.
+
+Ahead of bringing the updated post features into the master we had our end of week retro with Alice to check over our Agile process and make sure our project was up to speed. Our big tick was that we have a working app, deployed on Heroku via Travis! Hell yeah! But also plenty of things she would like to see... 1. a name field that then displays the relevant user next to their post. 2. Some styling would be good. 3. The ability to unlike a post.
+
+Another big take away from our session with Alice was that all of us didn't necessarily have a thorough understanding of the request/response cycle or MVC model of a ruby on rails web app. To try and remedy this we took another 30 mins to try and draw it out ourselves, the big '?' that came out of those 30mins was how the hell does 'config/routes.rb' look after our controllers!? Deciding this was a little above our pay grade (and to stop any more confusion) we decided to ask Alice to give us a hand. After a session on the white board we had an invaluable overview of how data works its way around a ruby on rail application! Ollie also came across another seriously useful [Request Response Cycle article](https://www.codecademy.com/articles/request-response-cycle-forms) from Codecademy.
+
 
 ### Summary of the day
 Mobbing on beginning the sign up page
