@@ -42,9 +42,13 @@ By the afternoon we were clear and able to make headway into the the sign-in and
 
 ### Thursday 20th June 2019
 
-Already Thursday! We AT LAST had a grasp on the basics of rails, so today was the day where progress into the features would be made.
+Already Thursday! AT LAST we felt we had a grasp on the basics of rails, so today was the day where progress into the features would be made.
 
-Our morning standup was far more effective. We had an initial round robin with a 30 second 'where you at with the project' and 'what you'd achieved', a seriously good process to set the scene. Secondly we planned off our feature model which made delegation of features way easier. Today we would start pairing for real, 
+We started with a bit more structure to our morning standup. We had an initial round robin with a 30 second 'where you at with the project' and 'what you'd achieved', a seriously good process to set the scene ahead of planning (, plus you get to whinge about the trials and tribulations of navigating around the rails Labyrinth and a hellish merge yesterday, but who doesn't enjoy a good whinge?). Secondly we planned off our feature model which made delegation of tasks way easier.
+
+The plan was to start pairing for real as opposed to working in groups of three or mobbing. We still had the two larger features to finish off, the signup feature which was taken by Vlad and Ollie, and the posts features taken by Magnus and Cosmin. Meanwhile Lucy and Edina would tackle the additional feature of adding a 'like' option to each post. As a lesson learnt from the previous day we would be trying to complete smaller and more frequent merges. Time to get to it.
+
+The pairing gave us a flying start. Everyone was fully invested in their own features but also had a good understanding of what was happening elsewhere in the project. Each group came across their own blockers but we now knew we had a fully functioning master that we could always fall back on. By the end of the day we had a posts feature where you could update and delete a post (it still wasn't user specific but nearly there), a sign in and sign up feature, as well as our very 'likes' feature. Some smooth progress. Tomorrow would be the day for the various branch merges, and given the drama the previous one landed us in there was a bit of nervous anticipation.
 
 
 ### Summary of the day
