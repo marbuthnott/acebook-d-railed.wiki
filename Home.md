@@ -62,13 +62,17 @@ Another aspect we had picked up on, and which Alice was able to help us out, was
 
 Coming back into it we got the posts features merged and launched into as much 'cleaning' of code as possible before letting loose over the weekend.
 
-### Monday 24th
+### Monday 24th June 2019
 
 Coming back in on Monday we had two new MVPs (Most Valuable Players). Edina had gotten into our 320 + rubocop fixes and knocked it out the park, the number of single apostrophes she replaced with double apostrophes makes the mind boggle! Damn it looked clean. Vlad had also spent time on a couple of the features, 'users can only update their own posts' and 'cannot edit a post 10 minutes after it was created'. It's one hell of a lift coming into work on a Monday to be told you're even further ahead than you initially thought. Edina and Vlad have made a friend for life!
 
-After our morning standup we split into our pairs and focused on
+After our morning standup we split into our pairs and focused on merging the work completed over the weekend, styling, and a handful of the smaller features, such as the password confirmation and adding an edit feature to the post object. Unfortunately what seemed to be a simple merge inevitably turned into more of a marathon. We encountered a number of issues over merging two branches simultaneously... this was our moment of group acceptance that merges are rarely easy!
 
-The next step was to merge the work. And what we thought should be a simple process turned into more of a marathon
+Finishing the day with an up-to-date master deployed onto Heroku was a positive, even if our Monday wasn't necessarily an over-productive one.
+
+### Tuesday 25th June 2019
+
+
 
 
 ### Summary of the day
