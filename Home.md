@@ -52,7 +52,7 @@ The pairing gave us a flying start. Everyone was fully invested in their own fea
 
 ### Friday 21st June 2019
 
-With some wizard like work from Edina, Vlad, Lucy and Ollie our merge worked like something close to clockwork, or at least the next best thing. With the sign/signup and likes features now in the master we were cooking on gas.
+With some wizard like work from Edina, Vlad, Lucy and Ollie our merge worked like something close to clockwork, or at least the next best thing. With the signin/signup and likes features now in the master we were cooking on gas.
 
 Ahead of bringing the updated post features into the master we had our end of week retro with Alice to check over our Agile process and make sure our project was up to speed. Our big tick was that we have a working app, deployed on Heroku via Travis! Hell yeah! But also plenty of things she would like to see... 1. a name field that then displays the relevant user next to their post. 2. Some styling would be good. 3. The ability to unlike a post.
 
@@ -60,7 +60,15 @@ Another big take away from our session with Alice was that all of us didn't nece
 
 Another aspect we had picked up on, and which Alice was able to help us out, was that we had only be implementing feature tests to test drive our application, and had, up until now, not been working with unit tests as we simply didn't know how to implement when using rails (the entire model is managed by active record and rails... where do we start!) Alice handed us a helpful resource, [what should we test in a rails app](https://github.com/makersacademy/course/blob/master/engineering_projects/toolbox.md#what-should-we-test-in-a-rails-app) (being late in the day the testing itself would have to wait until next week).
 
-Coming back into we got the posts features merged and launched into as much 'cleaning' of code as possible before letting loose over the weekend.
+Coming back into it we got the posts features merged and launched into as much 'cleaning' of code as possible before letting loose over the weekend.
+
+### Monday 24th
+
+Coming back in on Monday we had two new MVPs (Most Valuable Players). Edina had gotten into our 320 + rubocop fixes and knocked it out the park, the number of single apostrophes she replaced with double apostrophes makes the mind boggle! Damn it looked clean. Vlad had also spent time on a couple of the features, 'users can only update their own posts' and 'cannot edit a post 10 minutes after it was created'. It's one hell of a lift coming into work on a Monday to be told you're even further ahead than you initially thought. Edina and Vlad have made a friend for life!
+
+After our morning standup we split into our pairs and focused on
+
+The next step was to merge the work. And what we thought should be a simple process turned into more of a marathon
 
 
 ### Summary of the day
