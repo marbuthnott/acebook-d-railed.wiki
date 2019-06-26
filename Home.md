@@ -68,11 +68,22 @@ Coming back in on Monday we had two new MVPs (Most Valuable Players). Edina had 
 
 After our morning standup we split into our pairs and focused on merging the work completed over the weekend, styling, and a handful of the smaller features, such as the password confirmation and adding an edit feature to the post object. Unfortunately what seemed to be a simple merge inevitably turned into more of a marathon. We encountered a number of issues over merging two branches simultaneously... this was our moment of group acceptance that merges are rarely easy!
 
-Finishing the day with an up-to-date master deployed onto Heroku was a positive, even if our Monday wasn't necessarily an over-productive one.
+While the merge was ongoing our cohort Slack channel livened up and Katerina hit us with a number of new user stories, with a nudge to drop what we were doing and immediately move onto these new features. Luckily for us the merge was close to being finalised and with only a handful of the original user stories remaining, moving onto Katerina's didn't create any issues. On completing the merge there was just enough time to read through and discuss the new user stories, update our trello, and shut everything down before looking at delegating the features on Tuesday morning.
+
+Finishing the day with an up-to-date master deployed onto Heroku was a positive, even if our Monday achieved more in problem fixing than actually developing our app. At least we would be hitting Tuesday with a working app.
 
 ### Tuesday 25th June 2019
 
+Over our morning standup we realised that the new features Katerina had given us were significant. As opposed to the majority of features which can be added in small commits, these would have ramifications throughout the code and would, no doubt, come with teething problems.
 
+
+### Wednesday 26th June 2019
+
+Coming in on Wednesday morning we knew there were lingering problems associated with our new 'view posts on your own wall' feature (regardless of how awesome it is). For starters the update method within posts was throwing issues and we still hadn't merged the tonne of work that had been completed the previous day, meaning our master branch was a long way behind. All of this came out in the morning standup which emphasised the importance of brining everything up to speed before moving onto new features.
+
+First up Edina managed to singlehandedly tackle our update posts issue. We had known there was a problem with the rails path, however, having tried multiple variations from the rails route we couldn't get to the bottom of it and low and behold it was a seemingly straightforward fix of 'posts_users_path'. Another blocker taken down. The next task was to bring our branch up to speed before looking towards implementing new features.
+
+We hadn't stuck to our mantra that we took from our first week to only merge small amount of code at a time, although is was now clear this would not always be possible, what we had implemented was a big change to the app which had affected the entire code base. Remarkably, our code was testing green on Travis but with six heads around a single computer we hit a number of blockers associated with our database migrations on Heroku. With the issue highlighted all we need to do was understand the tech ahead of cracking the problem, and a simple change to a column name on TablePlus fixed it. Now... a current master deployed successfully on Heroku.
 
 
 ### Summary of the day
