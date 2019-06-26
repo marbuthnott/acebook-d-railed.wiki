@@ -87,6 +87,8 @@ We hadn't stuck to our mantra that we took from our first week to only merge sma
 
 Mid morning we came back together and looked at what needed to be completed. There were a number of smaller features that needed our focus, Vlad had been spending time getting to grips with bootstrap (for styling) and was now in a position to get it into production, and finally we still needed our search function. As ever there were smaller fixes around logging in when no user details were held in the terminal etc etc.
 
+During what was left of the day Vlad pulled out the big guns on the styling and went for a meerkat theme, thinking it would bring a 'inclusive' feel to our social networking app. There were also calls to have a floating image of Cosmin (see below) to appear on the screen every so often... sadly this was vetoed.
+
 
 ### Summary of the day
 Mobbing on beginning the sign up page
