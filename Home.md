@@ -89,6 +89,10 @@ Mid morning we came back together and looked at what needed to be completed. The
 
 During what was left of the day Vlad pulled out the big guns on the styling and went for a meerkat theme, thinking it would bring a 'inclusive' feel to our social networking app. There were also calls to have a floating image of Cosmin (see below) to appear on the screen every so often... sadly this was vetoed.
 
+### Thursday 27th June 2019
+
+Fixed error with displaying wall owners name on posts/index.
+
 
 ### Summary of the day
 Mobbing on beginning the sign up page
