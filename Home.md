@@ -77,8 +77,15 @@ Finishing the day with an up-to-date master deployed onto Heroku was a positive,
 
 ### Tuesday 25th June 2019
 
+As they say, new day, new MVC model. We had been conscious that our app was growing in complexity which was increasingly hard to follow, in order to manage this we put together a fresh MVC model by following our tutorial with Alice the week before. Additional the likes feature had required a new table so a CRC model seemed appropriate.
+
 Over our morning standup we realised that the new features Katerina had given us were significant. As opposed to the majority of features which can be added in small commits, these would have ramifications throughout the code and would, no doubt, come with teething problems.
 
+MVC MODEL:
+![MVC model](./images/acebook_request_response_cycle.png]
+
+CRC MODEL:
+![CRC model](./images/acebook_crc.png)
 
 ### Wednesday 26th June 2019
 
@@ -91,6 +98,8 @@ We hadn't stuck to our mantra that we took from our first week to only merge sma
 Mid morning we came back together and looked at what needed to be completed. There were a number of smaller features that needed our focus, Vlad had been spending time getting to grips with bootstrap (for styling) and was now in a position to get it into production, and finally we still needed our search function. As ever there were smaller fixes around logging in when no user details were held in the terminal etc etc.
 
 During what was left of the day Vlad pulled out the big guns on the styling and went for a meerkat theme, thinking it would bring a 'inclusive' feel to our social networking app. There were also calls to have a floating image of Cosmin (see below) to appear on the screen every so often... sadly this was vetoed.
+
+![Cosmin](.images/cosmin_selfie.jpeg)
 
 ### Thursday 27th June 2019
 
