@@ -99,7 +99,7 @@ Mid morning we came back together and looked at what needed to be completed. The
 
 During what was left of the day Vlad pulled out the big guns on the styling and went for a meerkat theme, thinking it would bring a 'inclusive' feel to our social networking app. There were also calls to have a floating image of Cosmin (see below) to appear on the screen every so often... sadly this was vetoed.
 
-![Cosmin](.images/cosmin_selfie.jpeg)
+![Cosmin](https://github.com/marbuthnott/acebook-d-railed/blob/master/images/cosmin_selfie.jpeg?raw=true)
 
 ### Thursday 27th June 2019
 
