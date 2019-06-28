@@ -29,7 +29,7 @@ Now to start our carefully coordinated plan to start on the code and nail the si
 By the end of day 2 we were 90% of the way there with the sign up feature, and after a night of rest and rails research we were confident of an 'ell ova good Wednesday. Full steam ahead!!
 
 FEATURE MODEL:
-![feature moedl](./acebook-d-railed/images/acebook_feature_diagram.png)
+![feature moedl](./images/acebook_feature_diagram.png)
 
 ### Wednesday 19th June 2019
 
