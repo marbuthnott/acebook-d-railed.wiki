@@ -82,7 +82,7 @@ As they say, new day, new MVC model. We had been conscious that our app was grow
 Over our morning standup we realised that the new features Katerina had given us were significant. As opposed to the majority of features which can be added in small commits, these would have ramifications throughout the code and would, no doubt, come with teething problems.
 
 MVC MODEL:
-![MVC model](https://github.com/marbuthnott/acebook-d-railed/blob/master/images/acebook_crc.png?raw=true]
+![MVC model](https://github.com/marbuthnott/acebook-d-railed/blob/master/images/acebook_crc.png?raw=true)
 
 CRC MODEL:
 ![CRC model](./images/acebook_crc.png)
