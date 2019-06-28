@@ -28,6 +28,9 @@ Now to start our carefully coordinated plan to start on the code and nail the si
 
 By the end of day 2 we were 90% of the way there with the sign up feature, and after a night of rest and rails research we were confident of an 'ell ova good Wednesday. Full steam ahead!!
 
+FEATURE MODEL:
+![feature moedl](./images/acebook_feature_diagram.png)
+
 ### Wednesday 19th June 2019
 
 Coming in on Wednesday feeling a little more confident on rails made a big difference. We made use of two awesome resources to start out with; the [rails starter guide](https://guides.rubyonrails.org/getting_started.html), and [ruby on rails in 60 minutes Youtube video](https://www.youtube.com/watch?v=pPy0GQJLZUM&t=2643s). Both tutorials demo setting up a CRUD (Create Read Update Destroy) application which is exactly what the Acebook user stories were asking us to do... 'This'll be a walk in the pack' we chimed in unison.
