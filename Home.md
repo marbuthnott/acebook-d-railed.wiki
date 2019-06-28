@@ -105,24 +105,6 @@ During what was left of the day Vlad pulled out the big guns on the styling and 
 
 Fixed error with displaying wall owners name on posts/index.
 
-
-### Summary of the day
-Mobbing on beginning the sign up page
-
-
-### What went well
-Got travis and heroku up and running
-First pull request and merge to master
-
-### What we could do better
-Mobbing session could have been done in one of the bigger rooms with a projector. 
-
-## Wednesday 19th June 2019
-### Summary of the day
-Split into 2 teams - 
-Ollie, Magnus and Lucy working on viewing, updating and deleting posts
-Vlad, Cosmin and Edina working on Sign up, Sign in and Sign out
-
 ### What went well
 Merge to master and deployed to Heroku
 
